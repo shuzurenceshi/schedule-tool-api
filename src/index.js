@@ -23,7 +23,7 @@ async function initDb(env) {
 
 async function handleRequest(request, env) {
   const url = new URL(request.url);
-  const path = url.pathname.replace('/api', '');
+  let path = url.pathname.replace('/api', '');
 
   if (request.method === 'OPTIONS') return new Response(null, { headers: CORS_HEADERS });
   if (!path.startsWith('/')) path = '/' + path;
