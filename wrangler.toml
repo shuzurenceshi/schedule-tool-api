@@ -1,0 +1,7 @@
+name = "daily-therapy-api"
+compatibility_date = "2024-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "therapy-schedule"
+database_id = "451b62d9-6cd0-421a-9b0b-ff6aeb6b99a1"
